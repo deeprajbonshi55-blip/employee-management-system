@@ -18,16 +18,16 @@ A responsive Employee Management System built with **React**, **Context API**, *
 ---
 
 ## 1. Admin Login Page
-![Admin Login](screenshots/Admin-login.png)
+![Admin Login](/employee-management-system/screenshots/Admin-login.png)
 
 ## 2. Employee Login Page
-![Employee Login](screenshots/Employee-login.png)
+![Employee Login](/employee-management-system/screenshots/Employee-login.png)
 
 ## 3.Creating-task-by-admin-for-the-employee Page
-![Task Creation](screenshots/Creating-task-by-admin-for-the-employee.png)
+![Task Creation](/employee-management-system/screenshots/Creating-task-by-admin-for-the-employee.png)
 
 ## 4. Employee-login-dashboard-rendering Page
-![Employee Dashboard](screenshots/Employee-login-dashboard-rendering.png)
+![Employee Dashboard](/employee-management-system/screenshots/Employee-login-dashboard-rendering.png)
 
 
 ## Tech Stack
